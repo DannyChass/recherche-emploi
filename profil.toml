@@ -1,0 +1,207 @@
+# =====================================================================
+#  PROFIL — Daniel Chassagnez (d'après le CV 2026)
+#  Développeur full stack TypeScript · React · Supabase — orientation DevOps et IA
+#  Recherche : emploi (CDI/CDD) ou missions freelance, toute la France
+# =====================================================================
+
+[recherche]
+# Une requête est envoyée à chaque API pour chaque mot-clé.
+mots_cles = [
+    "développeur react",
+    "développeur fullstack",
+    "développeur typescript",
+    "next.js",
+    "supabase",
+    "devops",
+    "développeur ia",
+]
+
+localisation = ""             # vide = toute la France (Adzuna, Jooble)
+departement = ""              # vide = toute la France (France Travail)
+rayon_km = 0                  # utilisé seulement si une localisation est renseignée
+publiees_depuis_jours = 14
+teletravail_accepte = true    # bonus si l'offre mentionne télétravail / hybride
+
+[sources]
+france_travail = true   # clés à mettre dans .env
+adzuna = true           # clés à mettre dans .env
+jooble = false          # clé à mettre dans .env, puis passer à true
+remotive = true         # sans clé : télétravail complet, CDI et missions (souvent en anglais)
+
+[titres]
+# Intitulés visés : gros bonus si l'un d'eux apparaît dans le titre de l'offre.
+cibles = [
+    "développeur", "developpeur", "developer", "dev",
+    "fullstack", "full stack", "full-stack", "front-end", "frontend",
+    "devops", "ingénieur logiciel", "software engineer",
+    "react", "next.js", "typescript",
+]
+
+[filtres]
+score_minimum = 40
+types_contrat_preferes = ["CDI", "CDD", "LIB", "Freelance"]   # LIB = indépendant chez France Travail
+salaire_minimum_annuel = 0
+experience_max_annees = 3   # pénalité si l'offre exige plus d'années d'expérience
+poids_competences_pour_max = 25   # points de poids trouvés pour obtenir le maximum en compétences
+mots_exclus_titre = [
+    "stage", "stagiaire", "alternance", "alternant", "apprenti", "apprentissage",
+    "senior", "sénior", "lead", "principal", "staff", "manager", "head of", "directeur", "architecte",
+]
+mots_exclus_description = []
+
+# ---------------------------------------------------------------------
+# Compétences : poids de 1 (petit plus) à 5 (cœur du profil).
+# ---------------------------------------------------------------------
+
+# --- Cœur : TypeScript / React ---
+[[competences]]
+nom = "TypeScript"
+poids = 5
+synonymes = []
+
+[[competences]]
+nom = "React"
+poids = 5
+synonymes = ["react.js", "reactjs", "react 19"]
+
+[[competences]]
+nom = "JavaScript"
+poids = 4
+synonymes = ["js", "es6", "ecmascript"]
+
+[[competences]]
+nom = "Next.js"
+poids = 4
+synonymes = ["nextjs", "next js"]
+
+# --- Back end ---
+[[competences]]
+nom = "Supabase"
+poids = 4
+synonymes = ["edge functions", "row level security", "rls"]
+
+[[competences]]
+nom = "PostgreSQL"
+poids = 4
+synonymes = ["postgres", "sql", "mysql", "migrations sql"]
+
+[[competences]]
+nom = "API REST"
+poids = 3
+synonymes = ["rest", "restful", "api rest", "apis rest"]
+
+[[competences]]
+nom = "Node.js"
+poids = 3
+synonymes = ["nodejs", "node", "express.js", "expressjs"]
+
+[[competences]]
+nom = "MongoDB"
+poids = 2
+synonymes = ["mongo", "mongoose", "nosql"]
+
+# --- IA (MyTrainia) ---
+[[competences]]
+nom = "IA / LLM"
+poids = 4
+synonymes = ["ia", "ia generative", "intelligence artificielle", "llm", "openai", "chatgpt",
+             "gpt", "groq", "mistral", "anthropic", "rag", "prompt", "prompt engineering", "genai"]
+
+# --- DevOps ---
+[[competences]]
+nom = "CI/CD"
+poids = 3
+synonymes = ["ci/cd", "ci cd", "github actions", "gitlab ci", "integration continue", "deploiement continu"]
+
+[[competences]]
+nom = "Docker"
+poids = 3
+synonymes = ["docker-compose", "conteneur", "conteneurs", "container"]
+
+[[competences]]
+nom = "Linux"
+poids = 3
+synonymes = ["debian", "ubuntu", "unix", "ssh", "bash", "shell"]
+
+[[competences]]
+nom = "Cloud"
+poids = 2
+synonymes = ["cloudflare", "vercel", "aws", "gcp", "azure", "ovh", "scaleway"]
+
+[[competences]]
+nom = "Git"
+poids = 2
+synonymes = ["github", "gitlab"]
+
+# --- Front : outillage ---
+[[competences]]
+nom = "Vite"
+poids = 2
+synonymes = ["vitejs"]
+
+[[competences]]
+nom = "Tailwind / shadcn"
+poids = 2
+synonymes = ["tailwind", "tailwindcss", "shadcn", "shadcn/ui"]
+
+[[competences]]
+nom = "TanStack Query / Zustand"
+poids = 2
+synonymes = ["tanstack", "react query", "zustand"]
+
+[[competences]]
+nom = "HTML / CSS"
+poids = 1
+synonymes = ["html", "css", "html5", "css3"]
+
+# --- Qualité, produit ---
+[[competences]]
+nom = "Tests"
+poids = 2
+synonymes = ["vitest", "jest", "tests unitaires", "testing library", "tdd"]
+
+[[competences]]
+nom = "Stripe"
+poids = 2
+synonymes = ["paiement en ligne"]
+
+[[competences]]
+nom = "RGPD / GA4"
+poids = 1
+synonymes = ["rgpd", "gdpr", "ga4", "google analytics"]
+
+[[competences]]
+nom = "Mobile (Capacitor)"
+poids = 1
+synonymes = ["capacitor", "ionic", "pwa"]
+
+[[competences]]
+nom = "EdTech"
+poids = 1
+synonymes = ["edtech", "education", "soutien scolaire", "e-learning", "pedagogique"]
+
+# --- Secondaires ---
+[[competences]]
+nom = "PHP"
+poids = 1
+synonymes = []
+
+[[competences]]
+nom = "Java"
+poids = 1
+synonymes = []
+
+[[competences]]
+nom = "Python"
+poids = 1
+synonymes = []
+
+[[competences]]
+nom = "C# / Unity"
+poids = 1
+synonymes = ["c#", "unity"]
+
+[[competences]]
+nom = "Anglais"
+poids = 1
+synonymes = ["english"]
